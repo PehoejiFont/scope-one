@@ -1,2 +1,9 @@
 * text eol=lf
 *.bat text eol=crlf
+
+# Fonts are binary: never convert line endings inside them
+*.ttf binary
+*.otf binary
+*.ttc binary
+*.woff binary
+*.woff2 binary
